@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>見積・工事の相談｜株式会社名東木材</title>
+<meta name="description" content="愛知県東海市の名東木材。木材・建材・住宅設備の販売、プレカット、材工一式のご相談を承ります。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600&amp;family=Zen+Kaku+Gothic+New:wght@500;700;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="proto"><div class="wrap">社内検討用の試作です。<span class="chk">仮</span> の付いた箇所は確定前の内容です。公開前に確認が必要です。</div></div>
+<header><div class="bar">
+  <a class="logo" href="index.html"><span class="mark" aria-hidden="true"></span><span><small>株式会社</small>名東木材</span></a>
+  <nav aria-label="メインメニュー"><ul><li><a href="index.html#news">お知らせ</a></li><li><a href="shizai.html">資材販売</a></li><li><a href="zaiko.html">材工一式</a></li><li><a href="precut.html">プレカット</a></li><li><a href="company.html">会社案内</a></li></ul></nav>
+  <div class="acts"><a class="tel" href="tel:0526035216">052-603-5216</a><a class="pill red" href="contact.html">見積・相談</a></div>
+</div></header>
+<main><section><div class="wrap" style="max-width:980px">
+<h1 style="font-size:clamp(27px,3.1vw,42px);line-height:1.6;margin:0"><span class="en">Contact</span>見積・工事の相談</h1>
+<p>お急ぎの場合は <a href="tel:0526035216" style="white-space:nowrap;text-decoration:underline">052-603-5216</a> へお電話ください。</p>
+<form id="f">
+    <fieldset class="full"><legend>ご相談の内容</legend><div class="radios">
+      <label><input type="radio" name="kind" id="k1" checked>材工一式</label><label><input type="radio" name="kind" id="k2">材料の見積</label><label><input type="radio" name="kind" id="k3">プレカット</label><label><input type="radio" name="kind" id="k4">その他</label></div></fieldset>
+    <div><label for="co">会社名<i>必須</i></label><input id="co" required autocomplete="organization"></div>
+    <div><label for="nm">ご担当者名<i>必須</i></label><input id="nm" required autocomplete="name"></div>
+    <div><label for="tl">電話番号<i>必須</i></label><input id="tl" type="tel" required autocomplete="tel"></div>
+    <div><label for="em">メールアドレス<i>必須</i></label><input id="em" type="email" required autocomplete="email"></div>
+    <div><label for="ad">現場の所在地</label><input id="ad" placeholder="例：東海市富木島町"></div>
+    <div><label for="dt">希望の納期・着工時期</label><input id="dt" placeholder="例：2月中旬に着工"></div>
+    <div class="full"><label for="tx">内容<i>必須</i></label><textarea id="tx" rows="5" required placeholder="例：築35年の戸建て。サッシ8か所の交換と外壁の張替えを材工で見積希望"></textarea></div>
+    <div class="full"><label for="fl">図面・写真</label><input id="fl" type="file" multiple accept=".pdf,image/*"><p class="hint">PDFまたは画像。手書きの図面でもかまいません。</p></div>
+    <div class="full"><button class="pill red" type="submit">この内容で相談する</button><p id="msg" role="status"></p></div>
+  </form></div></section></main>
+<footer><div class="wrap"><div><b>株式会社名東木材</b><br>〒476-0011 愛知県東海市富木島町池下10番地3<br>TEL 052-603-5216</div><div><a href="https://www.meitoumokuzai.com/privacy-policy.html">個人情報保護方針</a></div></div></footer>
+<div class="dock"><a href="tel:0526035216">電話する</a><a href="contact.html">見積・相談</a></div>
+<script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('msg').textContent='これは試作のため、送信されていません。本番ではここに受付完了の案内が表示されます。';});</script>
+</body>
+</html>
